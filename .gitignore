@@ -1,0 +1,19 @@
+# Python build / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Datasets, outputs, and model weights
+data/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx

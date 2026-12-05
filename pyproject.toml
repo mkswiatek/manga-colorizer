@@ -1,0 +1,26 @@
+[project]
+name = "manga-colorizer"
+version = "0.1.0"
+description = "CIELAB U-Net manga colorizer with sparse color hints and PatchGAN refinement."
+readme = "README.md"
+authors = [
+    { name = "mkswiatek", email = "mkswiatek@student.agh.edu.pl" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.3,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
