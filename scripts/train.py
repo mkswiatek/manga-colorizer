@@ -35,7 +35,7 @@ def train_one_epoch(
 ) -> float:
     """Run one training epoch and return the average L1 loss."""
     model.train()
-    use_amp = device.type == "cuda"
+    use_amp = device.type == "cuda" and torch.cuda.is_bf16_supported()
     total_loss = 0.0
     for inputs, target_ab in loader:
         inputs = inputs.to(device)
